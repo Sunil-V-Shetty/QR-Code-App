@@ -1,4 +1,5 @@
 import org.gradle.api.artifacts.dsl.DependencyHandler
+import org.gradle.api.artifacts.ExternalModuleDependency
 
 object DependencyExtension {
     @JvmStatic
@@ -29,7 +30,9 @@ object DependencyExtension {
         target.add("implementation", Dependencies.moshi)
         target.add("implementation", Dependencies.zxingCore)
         target.add("implementation", Dependencies.colorPickerView)
-        target.add("implementation", Dependencies.ezVCard)
+        val ezVCard = target.add("implementation", Dependencies.ezVCard) as ExternalModuleDependency
+        // The app writes plain-text vCards; FreeMarker only backs ez-vcard's optional HTML writer.
+        ezVCard.exclude(mapOf("group" to "org.freemarker", "module" to "freemarker"))
         target.add("implementation", Dependencies.materialIntro)
     }
 

@@ -1,1 +1,5 @@
 -keep class ezvcard.* { *; }
+-dontwarn freemarker.template.Configuration
+-dontwarn freemarker.template.Template
+-dontwarn freemarker.template.TemplateException
+-dontwarn freemarker.template.Version
