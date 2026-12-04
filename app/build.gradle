@@ -1,0 +1,14 @@
+
+
+
+
+apply plugin: Plugins.androidApplication
+apply from: "$rootDir/gradle/android-config.gradle"
+
+dependencies {
+    implementation fileTree(dir: "libs", include: ["*.jar"])
+    DependencyExtension.androidX(delegate)
+    DependencyExtension.cameraX(delegate)
+    DependencyExtension.qrAndStorage(delegate)
+    DependencyExtension.debugTools(delegate)
+}

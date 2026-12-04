@@ -1,0 +1,30 @@
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory>
+        <SwitchPreference
+            app:key="batch_scan"
+            app:title="@string/batch_scan"
+            app:summary="@string/toggle_dialogs"
+            app:icon="@drawable/ic_round_scanner_24"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/support">
+        <Preference
+            app:key="share_app"
+            app:title="@string/share"
+            app:defaultValue="@string/promo_share_description"
+            app:summary="@string/share_with_others"
+            app:icon="@drawable/ic_round_share_24"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/about">
+
+        <Preference
+            app:icon="@drawable/ic_baseline_info_outline_24"
+            app:key="about"
+            app:title="@string/about"/>
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

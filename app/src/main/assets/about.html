@@ -1,0 +1,95 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+
+  <title>About QR Code App</title>
+
+  <style>
+    body {
+      font: 16px/1.7 -apple-system, BlinkMacSystemFont,
+            "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 32px 24px;
+      color: CanvasText;
+      background: Canvas;
+    }
+
+    main {
+      max-width: 560px;
+      margin: 10vh auto;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 650;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+
+    p {
+      color: GrayText;
+      margin: 10px 0;
+    }
+
+    .links {
+      margin-top: 24px;
+    }
+
+    a {
+      color: LinkText;
+      text-decoration: none;
+      margin-right: 16px;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid GrayText;
+      font-size: 13px;
+      color: GrayText;
+    }
+  </style>
+</head>
+
+<body>
+<main>
+  <h1>QR Code App</h1>
+
+  <p>
+    A simple and convenient application for
+    scanning and generating QR codes.
+  </p>
+
+  <p>Maintained by <strong>Sunil V</strong>.</p>
+
+  <div class="links">
+    <a href="https://github.com/Sunil-V-Shetty"
+       target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+    <a href="https://www.linkedin.com/in/sunil-shetty-166395284"
+       target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
+    <a href="https://github.com/Sunil-V-Shetty/QR-Code-App"
+       target="_blank" rel="noopener noreferrer">QR Repo ↗</a>
+  </div>
+
+  <footer>
+    © <span id="year"></span> Sunil V
+  </footer>
+</main>
+
+<script>
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+</body>
+</html>

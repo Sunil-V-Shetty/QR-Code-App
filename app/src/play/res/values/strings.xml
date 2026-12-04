@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <string name="oss_link" translatable="false">https://github.com/Sunil-V-Shetty/QR-Code-App</string>
+    <string name="open_source_view_or_contribute">View the source and contribute on GitHub. AGPLv3+.</string>
+    <string name="store_url" translatable="false">https://github.com/Sunil-V-Shetty/QR-Code-App</string>
+    <string name="watch_ads_description">Watch video to remove ads for the current session</string>
+    <string name="simple_description">Scan codes and create QR codes</string>
+    <string name="source_code">Open Source</string>
+</resources>

@@ -1,0 +1,7 @@
+
+
+
+
+
+rootProject.name = "QR Code App"
+include ':app'
